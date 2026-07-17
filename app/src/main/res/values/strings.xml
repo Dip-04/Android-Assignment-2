@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kidololand</string>
+    <string name="employees_title">Employees</string>
+    <string name="employee_details_title">Employee Details</string>
+    <string name="retry">Retry</string>
+    <string name="label_name">Name</string>
+    <string name="label_age">Age</string>
+    <string name="label_salary">Salary</string>
+</resources>

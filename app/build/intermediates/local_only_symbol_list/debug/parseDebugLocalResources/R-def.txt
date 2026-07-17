@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+id btnRetry
+id errorLayout
+id progressBar
+id recyclerView
+id toolbar
+id tvAge
+id tvAgeValue
+id tvEmpty
+id tvError
+id tvName
+id tvNameValue
+id tvSalary
+id tvSalaryValue
+layout activity_employee_details
+layout activity_main
+layout item_employee
+string app_name
+string employee_details_title
+string employees_title
+string label_age
+string label_name
+string label_salary
+string retry
+style Theme.Kidololand
